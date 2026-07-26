@@ -15,6 +15,13 @@
       "when": 1783016985222,
       "tag": "0001_magical_quentin_quire",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1784465025165,
+      "tag": "0002_uneven_newton_destine",
+      "breakpoints": true
     }
   ]
 }
